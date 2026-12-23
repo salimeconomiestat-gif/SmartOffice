@@ -466,6 +466,11 @@ export const DiagramStudio: React.FC<DiagramStudioProps> = ({ onCreateDoc }) => 
           </div>
         </aside>
       </div>
+
+      <div className="h-6 px-4 border-t border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 flex items-center justify-between text-[11px] text-slate-500 dark:text-slate-400 shrink-0">
+        <span>Smart Diagram &amp; Flowchart Studio</span>
+        <span className="font-medium">Developed by Slimani Salim</span>
+      </div>
     </div>
   );
 };

@@ -329,6 +329,11 @@ export const WorkspaceDashboard: React.FC<WorkspaceDashboardProps> = ({
             )}
           </div>
         </section>
+
+        <footer className="pt-4 border-t border-slate-200 dark:border-slate-800 flex flex-wrap items-center justify-between gap-2 text-[11px] text-slate-500 dark:text-slate-400">
+          <span>SmartOffice+ — Work Smarter. Create More. Achieve Greater.</span>
+          <span className="font-semibold text-slate-700 dark:text-slate-300">Developed by Slimani Salim</span>
+        </footer>
       </div>
     </div>
   );

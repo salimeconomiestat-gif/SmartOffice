@@ -4011,6 +4011,8 @@ export const DocxEditor: React.FC<DocxEditorProps> = ({
           <span className="hidden sm:inline">
             {content.pageSize || 'A4'} · {content.orientation === 'landscape' ? 'Landscape' : 'Portrait'}
           </span>
+          <span className="hidden lg:inline text-slate-300 dark:text-slate-700">|</span>
+          <span className="hidden lg:inline text-slate-500 dark:text-slate-400">Developed by Slimani Salim</span>
         </div>
 
         <div className="flex items-center gap-1.5 shrink-0">

@@ -349,6 +349,11 @@ export const BrandStudioView: React.FC<BrandStudioViewProps> = ({ onReplaySplash
           ))}
         </div>
       </section>
+
+      <div className="pt-4 border-t border-slate-200 dark:border-slate-800 flex items-center justify-between text-[11px] text-slate-500 dark:text-slate-400">
+        <span>SmartOffice+ Brand Identity Studio</span>
+        <span className="font-medium">Developed by Slimani Salim</span>
+      </div>
     </div>
   );
 };

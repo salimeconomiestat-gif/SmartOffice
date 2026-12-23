@@ -3980,6 +3980,14 @@ export const PdfStudio: React.FC<PdfStudioProps> = ({
         )}
       </div>
 
+      {/* Studio Status Bar */}
+      <div className="h-6 px-3 border-t border-slate-800 bg-[#0B1222] flex items-center justify-between text-[11px] text-slate-400 shrink-0 select-none">
+        <span className="truncate">
+          Smart PDF · Page {pageNumber} of {content.pageCount || 1} · {Math.round(zoom * 100)}%
+        </span>
+        <span className="font-medium text-slate-300 shrink-0">Developed by Slimani Salim</span>
+      </div>
+
       {/* Modals */}
       <PdfDocCreatorModal
         open={docCreatorOpen}

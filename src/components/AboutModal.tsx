@@ -82,9 +82,14 @@ export const AboutModal: React.FC<AboutModalProps> = ({
           </div>
 
           <div className="flex flex-wrap items-center justify-between gap-2 pt-2 border-t border-slate-200 dark:border-slate-800">
-            <span className="font-mono-tabular text-[11px] text-slate-500 dark:text-slate-400">
-              Edition: Desktop Studio Web · MIT / Open Workspace
-            </span>
+            <div className="space-y-0.5">
+              <div className="text-xs font-semibold text-slate-800 dark:text-slate-100">
+                Developed by Slimani Salim
+              </div>
+              <div className="font-mono-tabular text-[11px] text-slate-500 dark:text-slate-400">
+                Edition: Desktop Studio Web · Open Workspace
+              </div>
+            </div>
             <div className="flex items-center gap-2">
               <button
                 type="button"

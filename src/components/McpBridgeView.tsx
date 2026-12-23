@@ -131,6 +131,11 @@ export const McpBridgeView: React.FC = () => {
           )}
         </div>
       </div>
+
+      <div className="max-w-4xl mx-auto mt-8 pt-4 border-t border-slate-200 dark:border-slate-800 flex items-center justify-between text-[11px] text-slate-500 dark:text-slate-400">
+        <span>MCP Server &amp; CLI Bridge</span>
+        <span className="font-medium">Developed by Slimani Salim</span>
+      </div>
     </div>
   );
 };

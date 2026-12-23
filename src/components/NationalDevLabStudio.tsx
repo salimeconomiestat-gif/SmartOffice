@@ -716,6 +716,11 @@ export const NationalDevLabStudio: React.FC<NationalDevLabStudioProps> = ({
           </table>
         </div>
       </div>
+
+      <div className="pt-4 border-t border-slate-200 dark:border-slate-800 flex items-center justify-between text-[11px] text-slate-500 dark:text-slate-400">
+        <span>National Development &amp; GIS Spatial Policy Lab</span>
+        <span className="font-medium">Developed by Slimani Salim</span>
+      </div>
     </div>
   );
 };

@@ -913,6 +913,9 @@ export const WordFileBackstage: React.FC<WordFileBackstageProps> = ({
               <div>
                 <div className="font-semibold text-sm">{content.author || 'Workspace Author'}</div>
                 <div className="text-slate-500">SmartOffice+ Local &amp; Cloud Publishing Suite</div>
+                <div className="text-[11px] text-slate-600 dark:text-slate-400 font-medium mt-0.5">
+                  Developed by Slimani Salim
+                </div>
                 <div className="text-[11px] text-emerald-600 mt-1">Status: Active Workspace Session</div>
               </div>
             </div>

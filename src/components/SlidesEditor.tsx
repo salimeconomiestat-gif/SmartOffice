@@ -3551,6 +3551,7 @@ export const SlidesEditor: React.FC<SlidesEditorProps> = ({
                   {zoomPct}%
                 </button>
                 <span className="font-mono-tabular hidden sm:inline">Preset: {tokens.name}</span>
+                <span className="hidden md:inline font-medium text-slate-500 dark:text-slate-400">· Developed by Slimani Salim</span>
               </div>
             </div>
             <textarea

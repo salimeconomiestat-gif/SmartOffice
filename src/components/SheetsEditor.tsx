@@ -2143,6 +2143,8 @@ export const SheetsEditor: React.FC<SheetsEditorProps> = ({
         <div className="hidden sm:flex items-center gap-2 text-[11px] text-slate-400 tabular-nums">
           <Eye className="w-3 h-3" />
           <span>{showFormulas ? 'Formula Audit Mode' : 'Calculated View'}</span>
+          <span className="text-slate-300 dark:text-slate-700">|</span>
+          <span>Developed by Slimani Salim</span>
         </div>
       </div>
 

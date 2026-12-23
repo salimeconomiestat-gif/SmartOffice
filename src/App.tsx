@@ -905,6 +905,9 @@ export default function App() {
                 <span>Contrast</span>
               </button>
             </div>
+            <div className="pt-1.5 border-t border-slate-100 dark:border-slate-800/80 text-center text-[10px] font-medium text-slate-400 dark:text-slate-500">
+              Developed by Slimani Salim
+            </div>
           </div>
         </aside>
       )}

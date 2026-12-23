@@ -45,6 +45,7 @@ export const StartupSplash: React.FC<StartupSplashProps> = ({ visible, onFinish 
           </h1>
           <p className="text-sm font-medium text-slate-200">Work Smarter. Create More. Achieve Greater.</p>
           <p className="text-xs font-medium text-[#16C8F4]">The Next-Generation Intelligent Office Suite</p>
+          <p className="text-[11px] font-semibold tracking-wide text-[#F5B942] pt-1">Developed by Slimani Salim</p>
         </div>
 
         <div className="w-56 h-1 rounded bg-slate-800 overflow-hidden">
