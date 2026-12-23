@@ -1,0 +1,6 @@
+{
+  "name": "RustOffice AI",
+  "description": "An AI-powered office productivity suite combining DOCX documents, XLSX spreadsheets, PPTX presentations, PDF studio, and Markdown/HTML editing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

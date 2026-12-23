@@ -1,0 +1,481 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  :root {
+    --font-sans: "Plus Jakarta Sans", "Noto Sans Arabic", system-ui, -apple-system, sans-serif;
+    --font-serif: "Source Serif 4", "Noto Sans Arabic", Georgia, serif;
+    --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+    --brand-navy: #07152F;
+    --brand-blue: #1677FF;
+    --brand-cyan: #16C8F4;
+    --brand-purple: #773BFF;
+    --brand-gold: #F5B942;
+  }
+
+  body {
+    font-family: var(--font-sans);
+  }
+}
+
+@keyframes fadeScaleIn {
+  from {
+    opacity: 0;
+    transform: scale(0.95) translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+}
+
+@keyframes splashBar {
+  from {
+    transform: scaleX(0.15);
+    transform-origin: left center;
+  }
+  to {
+    transform: scaleX(1);
+    transform-origin: left center;
+  }
+}
+
+.font-serif-doc {
+  font-family: var(--font-serif);
+}
+
+.font-mono-tabular {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Accessibility High-Contrast Mode */
+html.high-contrast {
+  --hc-border-light: #475569;
+  --hc-border-dark: #94a3b8;
+}
+
+html.high-contrast body {
+  color: #020617;
+}
+
+html.high-contrast.dark body {
+  color: #f8fafc;
+}
+
+html.high-contrast aside,
+html.high-contrast header,
+html.high-contrast table,
+html.high-contrast input,
+html.high-contrast select,
+html.high-contrast textarea,
+html.high-contrast button {
+  outline-offset: 1px;
+}
+
+html.high-contrast .border-slate-200 {
+  border-color: var(--hc-border-light);
+}
+
+html.high-contrast.dark .border-slate-800,
+html.high-contrast.dark .border-slate-700 {
+  border-color: var(--hc-border-dark);
+}
+
+html.high-contrast *:focus-visible {
+  outline: 2px solid #2563eb;
+  outline-offset: 2px;
+}
+
+/* Custom subtle scrollbars for desktop productivity feel */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(148, 163, 184, 0.35);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(148, 163, 184, 0.55);
+}
+
+/* Rich text editor prose styles */
+.doc-editor-prose h1 {
+  font-size: 1.875rem;
+  line-height: 1.25;
+  font-weight: 700;
+  margin-top: 1.25rem;
+  margin-bottom: 0.75rem;
+}
+
+.doc-editor-prose h2 {
+  font-size: 1.375rem;
+  line-height: 1.3;
+  font-weight: 600;
+  margin-top: 1.15rem;
+  margin-bottom: 0.5rem;
+}
+
+.doc-editor-prose h3 {
+  font-size: 1.125rem;
+  line-height: 1.35;
+  font-weight: 600;
+  margin-top: 1rem;
+  margin-bottom: 0.4rem;
+}
+
+.doc-editor-prose p {
+  margin-bottom: 0.75rem;
+  line-height: 1.65;
+}
+
+.doc-editor-prose ul {
+  list-style-type: disc;
+  padding-inline-start: 1.5rem;
+  margin-bottom: 0.75rem;
+}
+
+.doc-editor-prose ol {
+  list-style-type: decimal;
+  padding-inline-start: 1.5rem;
+  margin-bottom: 0.75rem;
+}
+
+.doc-editor-prose table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 1rem 0;
+}
+
+.doc-editor-prose th,
+.doc-editor-prose td {
+  border: 1px solid rgba(148, 163, 184, 0.4);
+  padding: 0.5rem 0.75rem;
+  text-align: start;
+}
+
+.doc-editor-prose th {
+  background: rgba(148, 163, 184, 0.12);
+  font-weight: 600;
+}
+
+.doc-editor-prose blockquote {
+  padding-inline-start: 1rem;
+  font-style: italic;
+  opacity: 0.9;
+  margin: 0.75rem 0;
+  border-inline-start: 3px solid #64748b;
+}
+
+.doc-editor-prose h4 {
+  font-size: 1rem;
+  line-height: 1.4;
+  font-weight: 600;
+  margin-top: 0.85rem;
+  margin-bottom: 0.3rem;
+}
+
+.doc-editor-prose pre,
+.doc-editor-prose code {
+  font-family: var(--font-mono);
+  background: rgba(148, 163, 184, 0.14);
+  border-radius: 4px;
+}
+
+.doc-editor-prose pre {
+  padding: 0.75rem 1rem;
+  overflow-x: auto;
+  font-size: 0.85rem;
+  margin: 0.75rem 0;
+}
+
+.doc-editor-prose ins {
+  background: rgba(16, 185, 129, 0.18);
+  color: #065f46;
+  text-decoration: underline;
+  padding: 0 2px;
+  border-radius: 2px;
+}
+
+.doc-editor-prose del {
+  background: rgba(239, 68, 68, 0.16);
+  color: #991b1b;
+  text-decoration: line-through;
+  padding: 0 2px;
+  border-radius: 2px;
+}
+
+.doc-editor-prose hr[data-page-break="true"] {
+  border: none;
+  border-top: 2px dashed #94a3b8;
+  margin: 1.75rem 0;
+  position: relative;
+}
+
+.doc-editor-prose.show-formatting-marks p::after,
+.doc-editor-prose.show-formatting-marks h1::after,
+.doc-editor-prose.show-formatting-marks h2::after,
+.doc-editor-prose.show-formatting-marks h3::after,
+.doc-editor-prose.show-formatting-marks li::after {
+  content: " ¶";
+  color: #3b82f6;
+  opacity: 0.45;
+  font-size: 0.8em;
+  user-select: none;
+}
+
+.doc-theme-academic-navy h1,
+.doc-theme-academic-navy h2 {
+  color: #1e3a8a;
+}
+
+.doc-theme-oxford-burgundy h1,
+.doc-theme-oxford-burgundy h2 {
+  color: #7f1d1d;
+}
+
+.doc-theme-sage-research h1,
+.doc-theme-sage-research h2 {
+  color: #065f46;
+}
+
+.doc-theme-slate-modern h1 {
+  border-bottom: 2px solid #0f172a;
+  padding-bottom: 0.4rem;
+}
+
+.doc-theme-executive-gold h1,
+.doc-theme-executive-gold h2 {
+  color: #92400e;
+}
+
+.doc-theme-minimal-ink h1,
+.doc-theme-minimal-ink h2 {
+  color: #0f172a;
+  letter-spacing: -0.02em;
+}
+
+/* Word Design Tab: Paragraph Spacing & Color Palette Hooks */
+.doc-editor-prose {
+  --doc-para-mb: 0.75rem;
+}
+
+.doc-editor-prose p {
+  margin-bottom: var(--doc-para-mb, 0.75rem);
+}
+
+.doc-palette-applied h1,
+.doc-palette-applied h2,
+.doc-palette-applied h3 {
+  color: var(--doc-accent, #1e3a8a);
+}
+
+.doc-palette-applied blockquote,
+.doc-palette-applied .callout-box {
+  border-inline-start-color: var(--doc-accent, #1e3a8a);
+}
+
+.doc-palette-applied th {
+  background: var(--doc-accent-soft, rgba(30, 58, 138, 0.1));
+}
+
+/* Word Design Tab: Style Sets */
+.doc-styleset-elegant h1 {
+  font-weight: 500;
+  letter-spacing: 0.04em;
+  border-bottom: 1px solid rgba(148, 163, 184, 0.45);
+  padding-bottom: 0.35rem;
+}
+.doc-styleset-stylish h1 {
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  font-weight: 700;
+}
+.doc-styleset-bw-classic h1,
+.doc-styleset-bw-classic h2 {
+  color: #0f172a !important;
+  font-family: Georgia, serif;
+}
+.doc-styleset-bw-numbered h1,
+.doc-styleset-bw-numbered h2 {
+  color: #0f172a !important;
+  border-bottom: 1px solid #cbd5e1;
+  padding-bottom: 0.25rem;
+}
+.doc-styleset-casual h1 {
+  font-weight: 800;
+  letter-spacing: -0.02em;
+}
+.doc-styleset-centered h1,
+.doc-styleset-centered h2 {
+  text-align: center;
+}
+.doc-styleset-lines h1 {
+  border-top: 2px solid var(--doc-accent, #1e3a8a);
+  border-bottom: 1px solid var(--doc-accent, #1e3a8a);
+  padding: 0.4rem 0;
+  text-align: center;
+}
+.doc-styleset-minimalist h1 {
+  font-weight: 300;
+  font-size: 2rem;
+}
+.doc-styleset-shaded h1 {
+  background: var(--doc-accent-soft, #eff6ff);
+  padding: 0.5rem 0.75rem;
+  border-inline-start: 4px solid var(--doc-accent, #1e3a8a);
+}
+
+/* Word Design Tab: Visual Effects */
+.doc-effects-soft-shadow table,
+.doc-effects-soft-shadow .callout-box,
+.doc-effects-soft-shadow img {
+  box-shadow: 0 6px 18px rgba(15, 23, 42, 0.08);
+}
+
+.doc-effects-crisp-border table,
+.doc-effects-crisp-border .callout-box {
+  border: 1.5px solid #334155 !important;
+}
+
+.doc-effects-rounded-cards table,
+.doc-effects-rounded-cards .callout-box,
+.doc-effects-rounded-cards blockquote {
+  border-radius: 10px;
+}
+
+.doc-effects-flat-print * {
+  box-shadow: none !important;
+}
+
+/* Word Layout Tab: Hyphenation & Line Numbers */
+.doc-hyphenate-auto {
+  hyphens: auto;
+  overflow-wrap: break-word;
+}
+
+.doc-line-numbers {
+  counter-reset: docline;
+  padding-inline-start: 2.25rem;
+  position: relative;
+}
+
+.doc-line-numbers > p,
+.doc-line-numbers > h1,
+.doc-line-numbers > h2,
+.doc-line-numbers > h3,
+.doc-line-numbers > h4,
+.doc-line-numbers > blockquote {
+  counter-increment: docline;
+  position: relative;
+}
+
+.doc-line-numbers > p::before,
+.doc-line-numbers > h1::before,
+.doc-line-numbers > h2::before,
+.doc-line-numbers > h3::before,
+.doc-line-numbers > h4::before,
+.doc-line-numbers > blockquote::before {
+  content: counter(docline);
+  position: absolute;
+  inset-inline-start: -2.1rem;
+  top: 0.15em;
+  width: 1.5rem;
+  text-align: end;
+  font-size: 0.68rem;
+  font-family: var(--font-mono);
+  color: #94a3b8;
+  user-select: none;
+  pointer-events: none;
+}
+
+/* Word View Tab: Gridlines, Outline View, Side-to-Side Movement */
+.doc-gridlines-overlay {
+  background-image:
+    linear-gradient(to right, rgba(148, 163, 184, 0.16) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(148, 163, 184, 0.16) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+
+.doc-outline-view h1::before,
+.doc-outline-view h2::before,
+.doc-outline-view h3::before,
+.doc-outline-view h4::before {
+  content: '⊞ ';
+  font-size: 0.78em;
+  color: #2563eb;
+  font-weight: 700;
+}
+
+.doc-outline-view p {
+  padding-inline-start: 1.25rem;
+  border-inline-start: 1px dashed rgba(148, 163, 184, 0.5);
+  font-size: 0.92em;
+}
+
+.doc-side-by-side-pages {
+  column-count: 2 !important;
+  column-gap: 2.5rem !important;
+  column-rule: 1px dashed rgba(148, 163, 184, 0.45);
+}
+
+/* Word Review Tab: Markup Display & Ink Visibility */
+.doc-markup-none ins {
+  background: transparent !important;
+  color: inherit !important;
+  text-decoration: none !important;
+  padding: 0 !important;
+}
+
+.doc-markup-none del,
+.doc-markup-simple del,
+.doc-hide-markup-insdel ins,
+.doc-hide-markup-insdel del {
+  display: none !important;
+}
+
+.doc-markup-original ins {
+  display: none !important;
+}
+
+.doc-markup-original del {
+  background: transparent !important;
+  color: inherit !important;
+  text-decoration: none !important;
+  padding: 0 !important;
+}
+
+.doc-markup-simple ins {
+  background: rgba(16, 185, 129, 0.08) !important;
+  border-inline-start: 2px solid #ef4444;
+  text-decoration: none !important;
+  padding-inline: 3px !important;
+}
+
+.doc-hide-ink svg[data-ink-stroke="true"],
+.doc-hide-ink [data-ink-annotation="true"] {
+  display: none !important;
+}
+
+/* Word Mailings Tab: Highlight Merge Fields */
+.doc-highlight-merge-fields [data-merge-field],
+.doc-highlight-merge-fields [data-merge-rule] {
+  background-color: #dbeafe !important;
+  color: #1e3a8a !important;
+  padding: 0 3px;
+  border-radius: 3px;
+  outline: 1px solid #93c5fd;
+}
+
+

@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024" role="img" aria-label="SmartOffice+ macOS Icon">
+  <defs>
+    <linearGradient id="mac-bg" x1="15%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0%" stop-color="#132F66" />
+      <stop offset="55%" stop-color="#07152F" />
+      <stop offset="100%" stop-color="#050F24" />
+    </linearGradient>
+  </defs>
+  <rect x="100" y="100" width="824" height="824" rx="185" fill="url(#mac-bg)" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="8" />
+  <g transform="translate(172, 172) scale(5.66)">
+    
+    <defs>
+      <linearGradient id="mac-grad-top" x1="18%" y1="8%" x2="84%" y2="62%">
+        <stop offset="0%" stop-color="#16C8F4" />
+        <stop offset="55%" stop-color="#1677FF" />
+        <stop offset="100%" stop-color="#1E4FD6" />
+      </linearGradient>
+      <linearGradient id="mac-grad-bot" x1="20%" y1="38%" x2="86%" y2="96%">
+        <stop offset="0%" stop-color="#1677FF" />
+        <stop offset="52%" stop-color="#5B4DFF" />
+        <stop offset="100%" stop-color="#773BFF" />
+      </linearGradient>
+      <linearGradient id="mac-grad-gold" x1="0%" y1="85%" x2="100%" y2="10%">
+        <stop offset="0%" stop-color="#E59A1A" />
+        <stop offset="55%" stop-color="#F5B942" />
+        <stop offset="100%" stop-color="#FFE08A" />
+      </linearGradient>
+    </defs>
+    <!-- Orbital Connectivity & AI Plus-Spark Crescent -->
+    <path d="M 19 75 C 7 56, 17 27, 52 16 C 69 11, 84 12, 96 17 C 83 17, 68 19, 54 24 C 24 35, 16 57, 25 71 C 27 74, 21 78, 19 75 Z" fill="url(#mac-grad-gold)" opacity="0.95" />
+    <!-- Upper Geometric S Ribbon -->
+    <path d="M 79 26 C 58 18, 30 23, 27 42 C 25 56, 42 61, 61 65 C 72 67, 81 71, 83 78 C 85 65, 76 54, 57 50 C 44 47, 41 42, 43 37 C 46 31, 61 30, 75 35 C 80 37, 84 30, 79 26 Z" fill="url(#mac-grad-top)" stroke="rgba(255,255,255,0.28)" stroke-width="0.8" />
+    <!-- Lower Geometric S Ribbon -->
+    <path d="M 38 94 C 59 102, 88 97, 92 77 C 94 63, 77 58, 58 54 C 46 52, 37 47, 36 40 C 33 53, 42 64, 61 68 C 75 71, 78 76, 75 82 C 71 88, 56 89, 42 84 C 37 82, 33 89, 38 94 Z" fill="url(#mac-grad-bot)" stroke="rgba(255,255,255,0.28)" stroke-width="0.8" />
+    <!-- Intelligent Plus-Spark Node -->
+    <path d="M 97 7 L 99.8 15.2 L 108 18 L 99.8 20.8 L 97 29 L 94.2 20.8 L 86 18 L 94.2 15.2 Z" fill="url(#mac-grad-gold)" />
+    <circle cx="22" cy="73" r="3.4" fill="url(#mac-grad-gold)" />
+  
+  </g>
+</svg>
